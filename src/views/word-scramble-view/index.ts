@@ -1,0 +1,1 @@
+export { WordScrambleView } from './view';

@@ -1,0 +1,1 @@
+export { CircledNumber } from './view';
