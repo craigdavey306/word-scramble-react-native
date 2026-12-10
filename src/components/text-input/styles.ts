@@ -27,10 +27,10 @@ export const createStyles = ({ spacing }: Theme) =>
     },
     input: {
       flex: 1,
-      minHeight: 32,
+      minHeight: spacing.xl,
     },
     errorContainer: {
-      minHeight: 32,
+      minHeight: spacing.xl,
       paddingHorizontal: spacing.sm,
     },
   });
